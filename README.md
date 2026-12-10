@@ -31,3 +31,6 @@ An AI-powered document assistant built using Python, Streamlit, Groq API and Sen
 5. Run the application:
 
    python -m streamlit run app.py
+## Final Application Output
+
+![RAG AI](Screenshot.png)
